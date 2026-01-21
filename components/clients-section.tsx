@@ -11,14 +11,11 @@ const clients = [
   { name: "Comau", logo: "https://asecsolutions.com.mx/wp-content/uploads/2025/02/Comau.webp" },
   { name: "Linamar", logo: "https://asecsolutions.com.mx/wp-content/uploads/2025/02/Linamar.webp" },
   { name: "Hirata", logo: "https://asecsolutions.com.mx/wp-content/uploads/2025/02/Hirata-1-1.webp" },
-<<<<<<< HEAD
   // Duplicate for seamless loop
   { name: "Marposs", logo: "https://asecsolutions.com.mx/wp-content/uploads/2025/02/marposs.webp" },
   { name: "Gehring", logo: "https://asecsolutions.com.mx/wp-content/uploads/2025/02/gehring.webp" },
   { name: "Ford", logo: "https://asecsolutions.com.mx/wp-content/uploads/2025/02/ford.webp" },
   { name: "Gaindu", logo: "https://asecsolutions.com.mx/wp-content/uploads/2025/02/Gaindu.webp" },
-=======
->>>>>>> 54be9d13b34bf52e71c3ad92f484897ad1ee1e12
 ]
 
 export function ClientsSection() {
@@ -37,7 +34,6 @@ export function ClientsSection() {
           }}
           className="flex items-center gap-24 pr-24"
         >
-<<<<<<< HEAD
           {[...clients, ...clients].map((client, index) => (
             <div key={`${client.name}-${index}`} className="flex-shrink-0 group">
               <img
@@ -46,30 +42,6 @@ export function ClientsSection() {
                 className="h-10 w-auto object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300 contrast-125"
               />
             </div>
-=======
-          <span className="text-muted-foreground text-sm uppercase tracking-wider font-medium">
-            Confían en nosotros los Líderes de la Industria
-          </span>
-        </motion.div>
-
-        {/* Client Logos Grid - Grayscale */}
-        <div className="flex flex-wrap justify-center items-center gap-x-16 gap-y-8">
-          {clients.map((client, index) => (
-            <motion.div
-              key={client.name}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.05 }}
-              className="opacity-60 hover:opacity-100 transition-all duration-300 px-4"
-            >
-              <img
-                src={client.logo}
-                alt={client.name}
-                className="h-12 w-auto object-contain grayscale hover:grayscale-0 transition-all duration-300"
-              />
-            </motion.div>
->>>>>>> 54be9d13b34bf52e71c3ad92f484897ad1ee1e12
           ))}
         </motion.div>
       </div>

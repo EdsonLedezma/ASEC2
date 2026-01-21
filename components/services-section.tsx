@@ -8,43 +8,22 @@ const services = [
   {
     id: "01",
     icon: Cpu,
-<<<<<<< HEAD
     title: "AUTOMATIZACIÓN INDUSTRIAL",
     description: "Programación PLC / SCADA / Robótica Fanuc & ABB",
-=======
-    title: "Automatización Industrial",
-    description:
-      "Soluciones completas de automatización incluyendo programación de PLC, sistemas SCADA, integración de robótica y optimización de procesos.",
-    features: ["Programación de PLC", "Sistemas SCADA", "Integración de Robótica", "Optimización de Procesos"],
->>>>>>> 54be9d13b34bf52e71c3ad92f484897ad1ee1e12
     image: "/Fotografías/ASEC-5.jpg",
   },
   {
     id: "02",
     icon: Wrench,
-<<<<<<< HEAD
     title: "MECANIZADO CNC DE PRECISIÓN",
     description: "Torneado / Fresado 5 Ejes / Tolerancia ±0.001mm",
-=======
-    title: "Mecanizado CNC",
-    description:
-      "Servicios de mecanizado CNC de precisión desde prototipos hasta producción de alto volumen con tolerancias de hasta 0.001mm.",
-    features: ["Fresado de 5 Ejes", "Torneado CNC", "Electroerosión por Hilo", "Prototipado Rápido"],
->>>>>>> 54be9d13b34bf52e71c3ad92f484897ad1ee1e12
     image: "/Fotografías/ASEC-6.jpg",
   },
   {
     id: "03",
     icon: PenTool,
-<<<<<<< HEAD
     title: "DISEÑO E INGENIERÍA",
     description: "CAD-CAM SolidWorks / Análisis FEA / Prototipado",
-=======
-    title: "Diseño Industrial",
-    description:
-      "Servicios integrales de ingeniería mecánica incluyendo CAD/CAM, simulación FEA y diseño de maquinaria personalizada.",
-    features: ["Servicios CAD/CAM", "Análisis FEA", "Diseño de Maquinaria", "Ingeniería Inversa"],
->>>>>>> 54be9d13b34bf52e71c3ad92f484897ad1ee1e12
     image: "/Fotografías/ASEC-7.jpg",
   },
 ]
