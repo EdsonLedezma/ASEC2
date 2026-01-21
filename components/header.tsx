@@ -130,14 +130,16 @@ export function Header() {
                 <AnimatePresence>
                   {isServicesOpen && (
                     <motion.div
-                      initial={{ opacity: 0, y: 8 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: 8 }}
-                      transition={{ duration: 0.15 }}
-                      className="absolute top-full left-1/2 -translate-x-1/2 pt-4"
-                      style={{ width: "1024px" }}
+                      initial={{ opacity: 0, y: 10, scale: 0.98 }}
+                      animate={{ opacity: 1, y: 0, scale: 1 }}
+                      exit={{ opacity: 0, y: 10, scale: 0.98 }}
+                      transition={{ duration: 0.2, ease: "easeOut" }}
+                      className="absolute top-full left-1/2 -translate-x-1/2 pt-6"
+                      style={{ width: "1100px", maxWidth: "90vw" }}
                     >
-                      <MegaMenuDropdown activeTab={activeTab} setActiveTab={setActiveTab} />
+                      <div className="bg-white/95 backdrop-blur-2xl rounded-2xl shadow-2xl shadow-black/10 border border-white/20 overflow-hidden ring-1 ring-black/5">
+                        <MegaMenuDropdown activeTab={activeTab} setActiveTab={setActiveTab} />
+                      </div>
                     </motion.div>
                   )}
                 </AnimatePresence>

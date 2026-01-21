@@ -8,22 +8,25 @@ const services = [
   {
     id: "01",
     icon: Cpu,
-    title: "AUTOMATIZACIÓN INDUSTRIAL",
-    description: "Programación PLC / SCADA / Robótica Fanuc & ABB",
+    title: "Automatización Industrial",
+    description: "Programación PLC / SCADA / Robótica",
+    longDescription: "Soluciones integrales de control y automatización para optimizar la eficiencia y seguridad de sus procesos.",
     image: "/Fotografías/ASEC-5.jpg",
   },
   {
     id: "02",
     icon: Wrench,
-    title: "MECANIZADO CNC DE PRECISIÓN",
-    description: "Torneado / Fresado 5 Ejes / Tolerancia ±0.001mm",
+    title: "Mecanizado CNC",
+    description: "Torneado / Fresado 5 Ejes",
+    longDescription: "Manufactura de piezas complejas con precisión micrométrica utilizando tecnología de vanguardia.",
     image: "/Fotografías/ASEC-6.jpg",
   },
   {
     id: "03",
     icon: PenTool,
-    title: "DISEÑO E INGENIERÍA",
-    description: "CAD-CAM SolidWorks / Análisis FEA / Prototipado",
+    title: "Diseño e Ingeniería",
+    description: "CAD-CAM / Análisis FEA",
+    longDescription: "Desde el concepto inicial hasta la validación final, transformamos ideas en realidad tangible.",
     image: "/Fotografías/ASEC-7.jpg",
   },
 ]
@@ -32,94 +35,102 @@ export function ServicesSection() {
   const [hoveredService, setHoveredService] = useState<string | null>(null)
 
   return (
-    <section id="services" className="bg-white text-black py-24 relative overflow-hidden">
-      {/* Background Grid */}
-      <div 
-        className="absolute inset-0 pointer-events-none opacity-[0.05]" 
-        style={{ 
-          backgroundImage: 'linear-gradient(#000 1px, transparent 1px), linear-gradient(90deg, #000 1px, transparent 1px)', 
-          backgroundSize: '40px 40px' 
-        }} 
-      />
-
-      <div className="max-w-7xl mx-auto px-8 relative z-10 w-full">
-        {/* Header */}
-        <div className="mb-20 flex flex-col md:flex-row justify-between items-end border-b border-black pb-8">
-            <div>
-                <span className="block font-mono text-xs tracking-widest text-[#0066CC] mb-2">
-                    // INDICE_DE_CAPACIDADES
-                </span>
-                <h2 className="text-5xl md:text-6xl font-black tracking-tighter uppercase">
-                    Nuestros<br/>Servicios
-                </h2>
+    <section id="services" className="bg-white py-24 lg:py-32 relative overflow-hidden">
+        {/* Soft Ambient Background */}
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-50/50 rounded-full blur-[100px] -z-10 translate-x-1/3 -translate-y-1/3" />
+        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-gray-50/50 rounded-full blur-[100px] -z-10 -translate-x-1/3 translate-y-1/3" />
+        
+        <div className="max-w-7xl mx-auto px-8 relative z-10 w-full">
+            <div className="flex flex-col md:flex-row justify-between items-end mb-24">
+                <div className="max-w-xl">
+                    <span className="text-[#0066CC] font-semibold text-sm tracking-widest uppercase mb-4 block">
+                        Soluciones Integrales
+                    </span>
+                    <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 tracking-tight leading-[1.1]">
+                        Excelencia en <br/>
+                        <span className="text-gray-400">Ingeniería</span>
+                    </h2>
+                </div>
+                <div className="hidden md:block max-w-sm text-right">
+                    <p className="text-gray-500 text-lg leading-relaxed">
+                        Impulsamos la industria con tecnología de punta y procesos certificados.
+                    </p>
+                </div>
             </div>
-            <div className="hidden md:block text-right">
-                <p className="font-mono text-xs text-gray-500 max-w-xs">
-                    SELECCIONE UN MÓDULO PARA VER ESPECIFICACIONES
-                    <br/>Estado: OPERATIVO
-                </p>
-            </div>
-        </div>
 
-        {/* Interactive List */}
-        <div className="flex flex-col">
-            {services.map((service) => (
-                <motion.div 
-                    key={service.id}
-                    initial="initial"
-                    whileHover="hover"
-                    onHoverStart={() => setHoveredService(service.image)}
-                    onHoverEnd={() => setHoveredService(null)}
-                    className="group border-b border-gray-200 hover:border-black py-12 flex flex-col md:flex-row justify-between items-center cursor-pointer transition-colors duration-300"
-                >
-                    <div className="flex items-center gap-8 w-full md:w-auto">
-                        <span className="font-mono text-xl text-gray-300 group-hover:text-[#0066CC] transition-colors">
-                            {service.id}
-                        </span>
-                        <div>
-                            <h3 className="text-2xl md:text-4xl font-bold tracking-tight mb-2 group-hover:translate-x-4 transition-transform duration-300">
-                                {service.title}
-                            </h3>
-                            <p className="font-mono text-xs md:text-sm text-gray-500 uppercase tracking-wider">
-                                {service.description}
-                            </p>
+            <div className="flex flex-col">
+                {services.map((service) => (
+                    <motion.div 
+                        key={service.id}
+                        initial="initial"
+                        whileHover="hover"
+                        onHoverStart={() => setHoveredService(service.image)}
+                        onHoverEnd={() => setHoveredService(null)}
+                        className="group relative border-t border-gray-100 py-16 cursor-pointer transition-colors duration-500 hover:border-gray-200"
+                    >
+                        <div className="flex flex-col md:flex-row items-baseline md:items-center justify-between gap-8 relative z-10">
+                            
+                            {/* Left: ID & Title */}
+                            <div className="flex items-center gap-8 md:gap-16 w-full md:w-1/2">
+                                <span className="font-mono text-sm text-gray-400 group-hover:text-[#0066CC] transition-colors duration-300">
+                                    /{service.id}
+                                </span>
+                                <h3 className="text-3xl md:text-4xl font-semibold text-gray-900 group-hover:translate-x-4 transition-transform duration-500 ease-out">
+                                    {service.title}
+                                </h3>
+                            </div>
+
+                            {/* Center: Description */}
+                            <div className="max-w-md hidden md:block opacity-60 group-hover:opacity-100 transition-opacity duration-500">
+                                <p className="text-gray-600 text-lg">
+                                    {service.description}
+                                </p>
+                            </div>
+
+                            {/* Right: Action */}
+                            <div className="flex items-center gap-2 opacity-0 group-hover:opacity-100 -translate-x-4 group-hover:translate-x-0 transition-all duration-500 ease-out">
+                                <span className="text-sm font-medium text-gray-900">Explorar</span>
+                                <div className="p-2 rounded-full bg-gray-100 group-hover:bg-[#0066CC] transition-colors duration-300">
+                                    <ArrowUpRight className="w-5 h-5 text-gray-900 group-hover:text-white transition-colors duration-300" />
+                                </div>
+                            </div>
                         </div>
-                    </div>
 
-                    <div className="hidden md:flex items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        <span className="font-mono text-xs mr-4 font-bold text-[#0066CC]">EXPLORAR</span>
-                        <ArrowUpRight className="w-6 h-6 text-[#0066CC]" />
-                    </div>
-                </motion.div>
-            ))}
+                        {/* Hover Background Accent */}
+                        <motion.div 
+                            variants={{
+                                initial: { height: 0, opacity: 0 },
+                                hover: { height: "100%", opacity: 1 }
+                            }}
+                            transition={{ duration: 0.3 }}
+                            className="absolute inset-0 bg-gray-50/50 -z-10"
+                        />
+                    </motion.div>
+                ))}
+            </div>
+            
+            <div className="w-full h-[1px] bg-gray-100" />
         </div>
-      </div>
 
-      {/* Floating Image Preview (follows cursor or fixed position) */}
-      <AnimatePresence>
-        {hoveredService && (
-            <motion.div 
-                initial={{ opacity: 0, scale: 0.9, x: 20 }}
-                animate={{ opacity: 1, scale: 1, x: 0 }}
-                exit={{ opacity: 0, scale: 0.9, x: 20 }}
-                transition={{ duration: 0.2 }}
-                className="hidden lg:block fixed top-1/2 right-20 -translate-y-1/2 w-[400px] h-[300px] z-20 pointer-events-none overflow-hidden border-2 border-[#0066CC] shadow-2xl bg-black"
-            >
-                {/* Image Overlay Texture */}
-                <div className="absolute inset-0 z-10 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
-                
-                {/* Technical crosshairs on the image */}
-                <div className="absolute top-4 left-4 w-4 h-4 border-t border-l border-white/50 z-20" />
-                <div className="absolute bottom-4 right-4 w-4 h-4 border-b border-r border-white/50 z-20" />
-
-                <img 
-                    src={hoveredService} 
-                    alt="Service Preview" 
-                    className="w-full h-full object-cover opacity-80 grayscale contrast-125"
-                />
-            </motion.div>
-        )}
-      </AnimatePresence>
+        {/* Floating Preview Image */}
+        <AnimatePresence>
+            {hoveredService && (
+                <motion.div 
+                    initial={{ opacity: 0, scale: 0.95, y: 20, rotate: -2 }}
+                    animate={{ opacity: 1, scale: 1, y: 0, rotate: 0 }}
+                    exit={{ opacity: 0, scale: 0.95, y: 20, rotate: -2 }}
+                    transition={{ duration: 0.4, type: "spring", stiffness: 100, damping: 20 }}
+                    className="fixed top-1/3 right-[10%] w-[500px] h-[350px] z-20 pointer-events-none hidden lg:block rounded-2xl overflow-hidden shadow-2xl shadow-black/20"
+                >
+                     <img 
+                        src={hoveredService} 
+                        alt="Service Preview" 
+                        className="w-full h-full object-cover"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+                </motion.div>
+            )}
+        </AnimatePresence>
     </section>
   )
 }

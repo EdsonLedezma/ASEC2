@@ -36,12 +36,6 @@ export function HeroSection() {
           transition={{ duration: 0.8 }}
           className="max-w-4xl"
         >
-          <div className="flex items-center gap-4 mb-6">
-            <div className="h-[1px] w-12 bg-[#0066CC]" />
-            <span className="text-[#0066CC] font-mono text-sm tracking-widest uppercase">
-              ESTADO DEL SISTEMA: OPERATIVO
-            </span>
-          </div>
 
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-black text-white leading-[0.9] tracking-tighter mb-8">
             PRECISIÓN
@@ -76,11 +70,7 @@ export function HeroSection() {
 
       {/* Bottom Ticker/Status */}
       <div className="absolute bottom-0 left-0 right-0 h-16 border-t border-white/10 bg-black/80 backdrop-blur-sm flex items-center px-8 justify-between">
-          <div className="flex gap-8 text-xs font-mono text-gray-500">
-              <span className="hidden md:inline">CPU: NORMAL</span>
-              <span className="hidden md:inline">MEM: OPTIMO</span>
-              <span>RED: CONECTADO</span>
-          </div>
+        
 
           <motion.div 
             animate={{ y: [0, 5, 0] }}
